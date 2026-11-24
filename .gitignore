@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Slicer output (machine-specific, regenerate from the STL files)
+*.gcode
+*.bgcode
+
+# Temporary files from export.sh
+*.echo
